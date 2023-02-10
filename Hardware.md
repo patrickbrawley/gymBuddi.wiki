@@ -1,0 +1,1 @@
+The list of the elements involved in the current design.
