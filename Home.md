@@ -3,6 +3,6 @@ This is our project for a digital personal trainer
 
 
 
-# [[Objective]]
+# [[About]]
 # [[Process]]
 # [[Contact Us]]
