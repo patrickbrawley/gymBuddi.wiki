@@ -1,6 +1,4 @@
-The objective of the project is to develop a digital spotter application for gym based exercises.
-
-**Motivation**  
+*Motivation*
 This fitness tool will analyse the users’ workout in real-time to assess if they are performing their workout exercises correctly. 
 
 **The Rate of Injury from Gym Exercise**  
