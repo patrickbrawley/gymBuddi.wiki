@@ -1,5 +1,9 @@
 *Motivation*
+
 This fitness tool will analyse the users’ workout in real-time to assess if they are performing their workout exercises correctly. 
+
+Encourage gym use by...........
+
 
 **The Rate of Injury from Gym Exercise**  
 As outlined from the National Safety Council (NSC), 409,000 injuries from exercise equipment were reported over 2021 which is the most in any category of sports and recreation. On top of that, around 41% of gym users have injured themselves whilst training as a result of poor execution or over extension.
