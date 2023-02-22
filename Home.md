@@ -11,3 +11,4 @@ This is our project for a digital personal trainer
 # [[Social Media]]
 # [[Development Plan]]
 # [[Future Work]]
+# [[Contact Us]]
