@@ -4,5 +4,10 @@ This is our project for a digital personal trainer
 
 
 # [[About]]
-# [[Process]]
-# [[Contact Us]]
+# [[Installation Guide]]
+# [[How It Works]]
+# [[Unit Tests]]
+# [[Developer Documentation]]
+# [[Social Media]]
+# [[Development Plan]]
+# [[Future Work]]
