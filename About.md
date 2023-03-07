@@ -10,7 +10,7 @@
 </br>
 <h2> How to use GymBuddi? </h2>
 </br> 
-<p> All you need to use GymBuddi is a raspberry pi, a camera module and a screen. Follow the simple steps in the installation section of the wiki to get yourself, and then you're ready to go! Select your exercise, place the GymBuddi hardware in front of you and begin. As you preform your exercise, GymBuddi will count your repitions and inform you with the necessary tips to correct any issues with your form, all in real-time! 
+<p> All you need to use GymBuddi is a raspberry pi, a camera module and a screen. Follow the simple steps in the installation section of the wiki , and then you're ready to go! Select your exercise, place the GymBuddi hardware in front of you and begin. As you preform your exercise, GymBuddi will count your repitions and inform you of the necessary tips to correct any issues with your form, all in real-time! 
 </br>
 </br>
 <h2> What can GymBuddi do for you? </h2>
