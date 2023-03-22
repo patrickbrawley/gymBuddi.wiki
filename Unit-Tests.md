@@ -8,7 +8,7 @@ For programming-based projects, Test-Driven Development (TDD) is essential for p
 
 ### Strategy 
 
-TDD may be enforced via unit testing measures which follow the Test Anything Protocol (TAP). This procedure is the industry approach for developing unit tests & producing bug reports and will be . The 
+TDD may be enforced via unit testing measures which follow the Test Anything Protocol (TAP). This procedure is the industry approach for developing unit tests & producing bug reports and was used to establish our unit tests. Unit tests are created by writing **assertions** which are macros that resemble function calls. 
 
 
  
