@@ -6,12 +6,15 @@ The hardware required for GymBuddi is a Raspberry Pi 4 and Camera. The Raspberry
 </div>
 <br>
 
-The images captured by the camera are initially in a raw format that cannot be easily used for data processing. Therefore, the images are processed using libraries such as OpenCV to enhance their quality and extract useful information. OpenCV (Open Source Computer Vision Library) is a popular computer vision library that is widely used in image processing applications. It provides various functions for image processing, including edge detection, object detection, and image segmentation. In the case of GymBuddi, OpenCV is used to preprocess the images captured by the camera to extract useful information about the user's body position. 
+The images captured by the camera are initially in a raw format that cannot be easily used for data processing. Therefore, the images are processed using libraries such as OpenCV to enhance their quality and extract useful information. OpenCV (Open Source Computer Vision Library) is a popular computer vision library that is widely used in image processing applications. It provides various functions for image processing, including edge detection, object detection, and image segmentation. In the case of GymBuddi, OpenCV is used to pre-process the images captured by the camera to extract useful information about the user's body position. 
 
 
 # Pose Classification 
-Discuss an overview of neural networks, models, computer vision etc. Discuss compilation and building of model. 
+Neural networks and machine learning are powerful technologies that enable computers to learn from data, identify patterns, and make predictions or classifications based on that learning. In a neural network, data is processed through a series of interconnected nodes, or "neurons", which adjust their connections and weights based on the input data, allowing the network to learn from the data over time. This learning process, known as training, involves feeding the network a large dataset with known inputs and outputs, and adjusting the network's parameters until it can accurately predict the outputs for new inputs.
 
+For GymBuddi, we used a MobileNetV2 model that was trained with TensorFlow and Keras on a dataset of exercise poses, such as the plank, sourced from Kaggle. The MobileNetV2 architecture is a popular choice for image classification tasks, as it is designed to be lightweight and efficient, making it well-suited for real-time pose classification on a Raspberry Pi. During the training process, the model was presented with a large number of images of various exercise poses, along with their associated labels, allowing it to learn the features and characteristics that are common to each pose.
+
+When running on the Raspberry Pi with GymBuddi, the camera captures images of the user, which are then processed using OpenCV. The MobileNetV2 model is then applied to this data to classify the pose, and provide feedback to the user. OpenCV provides GymBuddi with the ability to efficiently and accurately extract pose information from the camera feed, allowing for real-time pose classification and feedback. The combination of the MobileNetV2 model and OpenCV makes GymBuddi a powerful tool for tracking exercise form and providing real-time feedback to users.
 
 # GUI 
 Wait to talk to Andrew and Reece for further information. 
