@@ -26,8 +26,18 @@ Wait to talk to Andrew and Reece for further information.
 
 
 # Processing Pipeline 
-Preprocessor, Link Splitter 
 
+The primary focus in GymBuddi's software architecture design has been the development of an efficient video processing pipeline. The pipeline enables the detection and counting of exercise repetitions in real-time. The architecture consists of a series of interconnected components, or pipeline links, that process the video frames and extract relevant information about the exercises being performed.
 
+The main components of the GymBuddi processing pipeline include:
 
-# Real-time Considerations
+**Camera:** Captures video frames and generates events that are passed through the pipeline.
+
+**PreProcessor**: Handles image preprocessing tasks, such as pixel formatting and drawing rectangles.
+
+**LinkSplitter:** Serves as an intermediary between the PreProcessor and CNNProcessor, allowing the pipeline to branch out and pass the processed scene to multiple components simultaneously. This can be useful for scenarios where different processing elements need to receive the same input data without duplicating it.
+
+**CNNProcessor:** Applies the MobileNetV2-based CNN model to classify the exercise poses.
+**GUI:** Displays the video frames and the exercise repetition count.
+
+The LinkSplitter component enables efficient data flow in the pipeline by providing a way to share the same input across multiple processing stages without the need for redundant processing or data duplication.
