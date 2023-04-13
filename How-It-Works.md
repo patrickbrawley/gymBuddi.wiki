@@ -38,6 +38,20 @@ The main components of the GymBuddi processing pipeline include:
 **LinkSplitter:** Serves as an intermediary between the PreProcessor and CNNProcessor, allowing the pipeline to branch out and pass the processed scene to multiple components simultaneously. This can be useful for scenarios where different processing elements need to receive the same input data without duplicating it.
 
 **CNNProcessor:** Applies the MobileNetV2-based CNN model to classify the exercise poses.
+
 **GUI:** Displays the video frames and the exercise repetition count.
 
 The LinkSplitter component enables efficient data flow in the pipeline by providing a way to share the same input across multiple processing stages without the need for redundant processing or data duplication.
+
+# Real-time Considerations
+
+When building a computer vision pipeline, it's essential to consider the real-time processing constraints. In our example pipeline, several components help achieve real-time processing:
+
+**SchedulableLink:** By running the scheduling loop on a separate thread, the SchedulableLink ensures that the pipeline can process scenes without being blocked by time-consuming operations. The use of a BlockingQueue for managing scenes also allows the pipeline to wait for new scenes to become available without consuming unnecessary resources.
+
+**PipelineLink and LinkSplitter:** These components allow for easy chaining and splitting of processing elements in the pipeline. By making it simple to connect different processing stages, the pipeline can be optimized to minimize latency and maximize throughput.
+
+**PreProcessor: **The PreProcessor class reduces the amount of data that needs to be processed by focusing only on the region of interest and converting the pixel format to be compatible with OpenCV functions. This can help speed up subsequent processing stages.
+
+**CNNProcessor:** The CNNProcessor utilizes a trained Convolutional Neural Network (CNN) model for efficient pose estimation. CNNs are known for their ability to perform complex image processing tasks quickly, making them ideal for real-time applications.
+
