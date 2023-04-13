@@ -51,7 +51,7 @@ When building a computer vision pipeline, it's essential to consider the real-ti
 
 **PipelineLink and LinkSplitter:** These components allow for easy chaining and splitting of processing elements in the pipeline. By making it simple to connect different processing stages, the pipeline can be optimized to minimize latency and maximize throughput.
 
-**PreProcessor: **The PreProcessor class reduces the amount of data that needs to be processed by focusing only on the region of interest and converting the pixel format to be compatible with OpenCV functions. This can help speed up subsequent processing stages.
+**PreProcessor:** The PreProcessor class reduces the amount of data that needs to be processed by focusing only on the region of interest and converting the pixel format to be compatible with OpenCV functions. This can help speed up subsequent processing stages.
 
 **CNNProcessor:** The CNNProcessor utilizes a trained Convolutional Neural Network (CNN) model for efficient pose estimation. CNNs are known for their ability to perform complex image processing tasks quickly, making them ideal for real-time applications.
 
