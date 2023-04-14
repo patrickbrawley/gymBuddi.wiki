@@ -1,4 +1,4 @@
-# Future Work
+# Future Work - Whats next for the gymBuddi?
 
 Currently the gymBuddi team are working hard to train a TensorFlow CNN model to be used for video processing. The initial release will be for timing how long the user will be able to hold an exercise, such as a plank, with good form. 
 
