@@ -1,26 +1,28 @@
-#HOW TO INSTALL OUR GUI
+# HOW TO INSTALL OUR GUI
 
 The GymBuddi team are still working on developing our video processing code however we have released our GUI so feel free to take a look. Dont forget to follow us on social media to stay up to date on the projects progress!
 
-##Prerequisites
+## Prerequisites
 
-opencv recommend following this tutorial-  https://qengineering.eu/install-opencv-4.5-on-raspberry-64-os.html
+**OpenCV** is required to to run our project. This simple [tutorial](https://qengineering.eu/install-opencv-4.5-on-raspberry-64-os.html) from Qengineering is recommend. This can take a while to install so try and be patient!
 
-Install the QT5 and Qwt Development Packages
+**Qt** Is also required for our GUI. Please follow these simple steps to install Qt
 
-apt-get install qtdeclarative5-dev-tools
-apt-get install libqwt-qt5-dev
+Install the QT5 and Qwt Development Packages type the following commands into your raspberry pi terminal.
+
+<code>apt-get install qtdeclarative5-dev-tools
+apt-get install libqwt-qt5-dev</code>
 
 Thats all the prerequisites required! Your now ready to build your Personal Workout Companion
 
-##To Build
+## To Build type these commands into your terminal.
 
-cd PATH
-cmake 
+<code>cd PATH 
+cmake .
 make
 
-##To Run
-
+## To Run type this command into your terminal.
+<code>./gymBuddi
 
 Thats you ready to get your Gainz!!!
 
