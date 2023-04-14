@@ -37,6 +37,7 @@
 <br> 
 
 <h3>Video Processing</h3>
+
 The gymBuddi team for processing the images was based around a similar project discovered called [Signapse](https://github.com/albanjoseph/Signapse) This fantastic project is to help you learn American Sign Language and we highly recommend you check it out! 
 
 The code from Signapse was edited for the gymBuddi's personal use. By tailoring the code for your own personal use, gymBuddi was able to process video frames would allow users to ensure their form was correct and help them track their progress. The tailored code would help the product achieve its goals as being a personal work out companion! 
