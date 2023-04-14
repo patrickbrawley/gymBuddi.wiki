@@ -24,7 +24,7 @@ make
 ## To Run type this command into your terminal.
 <code>./gymBuddi
 
-Thats you ready to get your Gainz!!!
+## Thats you ready to get your Gainz!!!
 
 <div align="center">
    <img src=https://github.com/patrickbrawley/gymBuddi/blob/main/Images/sexyboys.jpg alt="hardware" width="600" div align=center />
