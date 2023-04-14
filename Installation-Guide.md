@@ -17,7 +17,8 @@ Thats all the prerequisites required! Your now ready to build your Personal Work
 
 ## To Build type these commands into your terminal.
 
-<code>cd PATH 
+<code> git clone https://github.com/patrickbrawley/gymBuddi.git
+cd gymBuddi/code/GUI-3 
 cmake .
 make
 
