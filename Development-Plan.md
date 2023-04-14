@@ -30,6 +30,6 @@
 <p>Sadly TensorFlow has defeated the gymBuddi team as of right now, however we plan to strike back!<\p> 
 
 <div align="center">
-   <img src=https://github.com/patrickbrawley/gymBuddi/blob/main/Images/starwars.jpg alt="hardware" width="600" div align=center />
+   <img src=https://github.com/patrickbrawley/gymBuddi/blob/main/Images/starwars.jpeg alt="hardware" width="600" div align=center />
 </div>
 <br> 
