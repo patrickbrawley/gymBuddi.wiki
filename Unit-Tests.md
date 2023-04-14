@@ -23,7 +23,7 @@ The unit tests for the GymBuddi were developed where applicable. Unit tests wher
 
 While unit testing for the GUI appeared counter-intuitive, test cases were developed to assess the functionality of the count-up timer and the camera operation. 
 
-The <code>countuptimer_test.cpp</code> test file 
+The <code>countuptimer_test.cpp</code> test file assesses the basic functionality of the <code>CountUpTimer</code> class. This unit test begins by defining the expected start and end values, the increment value, and the expected number of updates. The test then defines the update and finished callbacks where the update callback increments the number of updates and checks that the value is between the expected start and end values. The finished callback sets a flag to indicate that it has been called. Using these parameters, the timer is initialised where the test the test waits for the timer to finish by processing events using <code>QCoreApplication::processEvents()</code> until the finished callback is called. After the timer finishes, the test checks that the number of updates received is equal to the expected number of updates. The operation is verified by checking that it generates the expected number of updates, and that the updates are within the expected range. 
 
 
 
