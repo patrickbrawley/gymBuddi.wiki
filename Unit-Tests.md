@@ -1,14 +1,27 @@
 ## Unit Testing Overview
 
-This overview includes the method of unit testing implemented into our project. 
+This overview expands on the concept of unit testing and how it was integrated within our development process. 
 
 ### Purpose
 
-For programming-based projects, Test-Driven Development (TDD) is essential for progressing through the design/development phase. Unit testing is a design tool which enforced TDD and was applied to increase the robustness of our programming project, and to assess how our code performed when further design alterations were added.
+For programming-based projects, Test-Driven Development (TDD) is essential for progressing through the design/development phase. Unit testing is a design tool which enforces TDD and was applied to increase the robustness of our programming project, and to assess how our code performed when further design alterations were added.
+
+Unit tests aim to verify individual sections of code to ensure that singular function operates as intended. These tests are generally simplistic in nature however, they are crucial for solidifying the code 
+
+
+
+### Unit Testing - Background
+
+Unit tests are a type of software testing that aim to verify the individual components, or "units", of a system are working as expected. In the context of software development, a unit is typically a small, independently testable piece of code, such as a function or method.
+
+Unit tests are created by writing test code that invokes the unit being tested with specific inputs, and then verifying that the output or behavior of the unit matches the expected result. The test code is typically written using a unit testing framework, which provides tools for defining and running tests, as well as for reporting test results.
+
+
 
 ### Strategy 
 
 TDD may be enforced via unit testing measures which follow the Test Anything Protocol (TAP). This procedure is the industry approach for developing unit tests & producing bug reports and was used to establish our unit tests. Unit tests are created by writing **assertions** which are macros that resemble function calls. 
+
 
 
  
