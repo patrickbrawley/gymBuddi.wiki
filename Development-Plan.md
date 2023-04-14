@@ -45,3 +45,20 @@ The code from Signapse was edited for the gymBuddi's personal use. By tailoring 
 For more info on how the video processing code work jump over to out [How It Works](https://github.com/patrickbrawley/gymBuddi/wiki/How-It-Works) section
 
 <h3>GUI</h3>
+The development of the GymBuddi GUI was approached in a systematic and modular fashion, ensuring that each component was carefully designed and implemented to seamlessly work together. The GUI was built using the Qt5 framework, which provided a robust platform for creating an interactive and visually appealing user interface.
+
+The GUI was divided into six distinct elements to facilitate the modular design approach:
+
+Camera: This component is responsible for displaying the live stream images from the object classification system. It allows the user to watch the real-time video feed and the exercise pose recognition overlay.
+
+Timer: Designed to count up from 0 to 120 seconds, the timer provides users with a clear indication of their exercise duration. This allows users to monitor their performance.
+
+Buttons: A set of buttons were implemented to control the camera and other features of the application. For example, the start and stop buttons allow users to initiate and pause the live stream as needed. Currently, the buttons additionally control the timer whilst the CNN model is being developed.  
+
+Logo Ribbon: To establish brand identity and create a cohesive design, a logo ribbon was integrated into the GUI. This element adds a professional touch to the overall appearance and reinforces the GymBuddi brand.
+
+Rep Counter: This component displays the number of exercise repetitions completed by the user. By providing real-time feedback on performance, users can easily track their progress.
+
+Exercise Selection: A dedicated section for exercise selection was incorporated into the GUI, enabling users to choose from a variety of available exercises. This feature enhances the flexibility and versatility of the application, catering to user preferences.
+
+The modular approach allowed us to methodically develop and integrate each part, resulting in a comprehensive and cohesive user interface that enhances the overall GymBuddi experience.
