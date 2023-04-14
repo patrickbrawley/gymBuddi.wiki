@@ -19,7 +19,7 @@ Expectations, represented as "EXPECT_", are used when the condition is expected 
 
 ## The GymBuddi's Unit Tests
 
-The unit tests for the GymBuddi were developed where applicable. Unit tests where created to assess both the development of the classification model and the GUI. 
+The unit tests for the GymBuddi were developed where applicable and were created to assess both the development of the classification model, and the GUI. 
 
 
 ### GUI Unit Tests
@@ -32,6 +32,17 @@ In addition, the <code>camera_test.cpp</code> file assesses the start & stop fun
 
 
 ### Classification Model Unit Tests
+
+These unit tests were developed to assess the individual components of the classification operation. 
+
+The <code>cnnprocessor_test.cpp</code> test file assesses the CNNProcessor class by loading a sample image and creating a sample scene from the image. This validation case consists of three test cases where the first case, "ProcessScene", determines whether the CNNProcessor can process a scene and check that the result is a valid pose. 
+-----
+
+It calls the ProcessScene method of the cnnProcessor object passing the sample scene as input. The test then checks that the processed scene result is greater than the UNKNOWN pose value and less than the NUM_POSES value.
+
+The second test case "MakeBlob" tests whether the CNNProcessor can make a blob from a scene and checks that the resulting blob has the correct dimensions. It calls the MakeBlob method of the cnnProcessor object passing the sample scene as input. The test then checks that the resulting blob's width and height dimensions are equal to the input dimensions specified in the cnnProcessor settings.
+
+These two test cases verify that the CNNProcessor class works correctly by checking that it can process a scene and generate a blob of the correct size from a scene.
 
 
 
