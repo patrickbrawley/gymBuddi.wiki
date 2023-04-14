@@ -24,6 +24,11 @@ When running on the Raspberry Pi with GymBuddi, the camera captures images of th
 # GUI 
 Wait to talk to Andrew and Reece for further information. 
 
+<div align="center">
+   <img src=https://github.com/patrickbrawley/gymBuddi/blob/main/Images/sexyboys.jpg alt="hardware" width="600" div align=center />
+</div>
+<br>
+
 
 # Processing Pipeline 
 
