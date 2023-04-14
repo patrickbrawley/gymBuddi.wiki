@@ -23,7 +23,7 @@ The unit tests for the GymBuddi were developed where applicable. Unit tests wher
 
 While unit testing for the GUI appeared counter-intuitive, test cases were developed to assess the functionality of the count-up timer and the camera operation. 
 
-The "count
+The <code>countuptimer_test.cpp</code> test file 
 
 
 
