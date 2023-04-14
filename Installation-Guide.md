@@ -27,7 +27,7 @@ make
 Thats you ready to get your Gainz!!!
 
 <div align="center">
-   <img src=https://github.com/patrickbrawley/gymBuddi/blob/main/Images/sexyboys.jpeg alt="hardware" width="600" div align=center />
+   <img src=https://github.com/patrickbrawley/gymBuddi/blob/main/Images/sexyboys.jpg alt="hardware" width="600" div align=center />
 </div>
 <br>
 
