@@ -16,7 +16,7 @@
 <h3>Push, Pull, Merging </h3>
 <p> We used push, pull, and merging to share changes between team members and review each others work. When a task was completed, or significant progress was made, the changes would be pushed to our respective branches. Team members could then review each others work and provide feedback. If the changes were accepted, the branch would then be merged to main using pull requests. </p>
 
-<h4>Development Milestones</h4>
+<h2>Development Milestones</h2>
 <p>Originally the team were determined to implement 'TensorFlow lite PoseNet.' TFLite PoseNet is a machine learning model designed for real-time human pose estimation on mobile devices. It is built using TensorFlow Lite, a lightweight version of the TensorFlow machine learning framework optimised for mobile and embedded devices.</p>
 
 <p>The PoseNet model uses a deep convolutional neural network (CNN) to detect and estimate the 2D key points of a human body from an input image or video frame, which can be live stream. These key points are the positions of body joints such as the shoulders and hips. Once these key point locations are estimated, they can be analysed for use in the gymBuddi project by estimating the position the person is in. </p>
