@@ -17,6 +17,11 @@ TDD may be enforced via unit testing measures which follow the Test Anything Pro
 Expectations, represented as "EXPECT_", are used when the condition is expected to hold while assertions, represented as "ASSERT_", are used when the condition **must** hold. An EXPECT failure indicates that the code being tested is defective while an ASSERT failure indicates that the test suite itself is defective. 
 
 
+## Unit Testing Foundation
+
+In order for the unit tests to take fruition, a framework was required which can either be constructed or imported. For the gymBuddi's unit tests, the GoogleTest framework was selected for it's diverse testing library and it's ease of implementation. 
+
+
 ## The GymBuddi's Unit Tests
 
 The unit tests for the GymBuddi were developed where applicable and were created to assess both the development of the classification model, and the GUI. 
@@ -26,9 +31,13 @@ The unit tests for the GymBuddi were developed where applicable and were created
 
 While unit testing for the GUI appeared counter-intuitive, test cases were developed to assess the functionality of the count-up timer and the camera operation. 
 
+
 #### Count-up Timer Test
 
 The <code>countuptimer_test.cpp</code> test file assesses the basic functionality of the <code>CountUpTimer</code> class. This unit test begins by defining the expected start and end values, the increment value, and the expected number of updates. The test then defines the update and finished callbacks where the update callback increments the number of updates and checks that the value is between the expected start and end values. The finished callback sets a flag to indicate that it has been called. Using these parameters, the timer is initialised where the test the test waits for the timer to finish by processing events using <code>QCoreApplication::processEvents()</code> until the finished callback is called. After the timer finishes, the test checks that the number of updates received is equal to the expected number of updates. The operation is verified by checking that it generates the expected number of updates, and that the updates are within the expected range. 
+
+
+#### Camera Unit Test
 
 In addition, the <code>camera_test.cpp</code> file assesses the start & stop functionality by creating a mock pipeline link, starting the camera thread, waiting for the camera to capture a frame, stopping the camera thread, and then verifying that the camera is off and that the pipeline link received at least one scene. The test case begins by creating a <code>MockPipelineLink</code> object and a Camera object. The camera object's callback is set to the <code>MockPipelineLink</code> object. The test then initialises the camera by calling the Start() method. After starting the camera, the test waits for 500 milliseconds using <code>std::this_thread::sleep_for()</code> to allow the camera to capture at least one frame. The camera is then halted by calling the Stop() method. Finally, the test checks that the camera is off by calling the getOn() method and verifying that it returns false. It also checks that the mock pipeline link received at least one scene by calling the <code>getNumScenes()</code> method and verifying that it returns a value greater than zero. This operation is verified by checking that it can start and stop the camera thread, and that the pipeline link receives at least one scene.
 
@@ -37,19 +46,34 @@ In addition, the <code>camera_test.cpp</code> file assesses the start & stop fun
 
 These unit tests were developed to assess the individual components of the classification operation. 
 
+
+#### CNN Processor Unit Test
+
 The <code>cnnprocessor_test.cpp</code> test file assesses the CNNProcessor class by loading a sample image and creating a sample scene from the image. This validation case consists of three test cases where the first case, "ProcessScene", determines whether the CNNProcessor can process a scene and check that the result is a valid pose where it then checks that the processed scene result is greater than the UNKNOWN pose value and less than the NUM_POSES value. The second & third test case "MakeBlob" tests whether the CNNProcessor can make a blob from a scene and checks that the resulting blob has the correct dimensions. It then checks that the resulting blob's width and height dimensions are equal to the input dimensions specified in the cnnProcessor settings.
+
+
+#### Link Splitter Unit Test
 
 The <code>linksplitter_test.cpp</code> test file assesses the LinkSplitter class by ensuring that the LinkSplitter object correctly calls the registered callbacks for each scene that it processes. This test begins by creating a mock SceneCallback class that tracks how many times the NextScene function is called. From here, it creates a ConcreteLinkSplitter object, which is an implementation of the LinkSplitter class. The test itself creates two MockSceneCallback objects where it then registers them with the splitter object as the primary and secondary callbacks. After that, a Scene object is created with a black 100x100 pixel image where it is then passed through the splitter object's NextScene function. The test checks that the NextScene function was called exactly once for both the primary and secondary callbacks using the "EXPECT_EQ" macro.
 
+
+#### Pipeline Link Unit Test
+
 The <code>pipelinelink_test.cpp</code> test file assesses the PipelineLink class by ensuring that the PipelineLink object correctly calls the registered callbacks when scenes are passed through it and that it does not call unregistered callbacks. The test suite consists of two test cases which begins by defining a MockSceneCallback class that inherits it's properties from the SceneCallback class and overrides the NextScene method using the Google Mock library. The first test case, <code>TestNextSceneCallsRegisteredCallback</code>, creates a PipelineLink object and a MockSceneCallback object. The MockSceneCallback object is registered with the PipelineLink object using the RegisterCallback method. The test then uses the Google Mock library to expect that the NextScene method of the MockSceneCallback object will be called exactly once with a scene object when the NextScene method of the PipelineLink object is called with a scene object. The second test case, <code>TestNextSceneDoesNotCallUnregisteredCallback</code> is similar to the first test case, however the MockSceneCallback object is not registered with the PipelineLink object. The test expects that the NextScene method of the MockSceneCallback object will not be called when the NextScene method of the PipelineLink object is called with a scene object.
+
+
+
+#### Pre-processor Unit Test
 
 The <code>preprocessor_test.cpp</code> test file assesses the PreProcessor class by ensuring the ProcessScene method operates as intended. The test creates a sample input image and a corresponding Scene object where an instance of the PreProcessor class is then created with default settings. The BoundingBox class is then utilised to set to cover the entire input scene where the NextScene method of the PreProcessor class is then called with the input scene set as the input. The processed scene is obtained and observed to see if it has a green rectangle sketched on it. The presence of the green rectangle confirms that the ProcessScene method operates as intended.
 
+
+#### Scene Unit Test
+
 And finally, the <code>scene_test.cpp</code> test file assesses the constructor & the frame member of the Scene class as well as the BoundingBox class. The constructor test checks that when a Scene object is created, its result member variable is initialised to an empty string, and its regionOfInterest member variable is initialised to (0,0) for the upper left corner and (0,0) for the lower right corner. The frame member test sets a test matrix where it then checks that when assigned to the frame member variable of a Scene object, the dimensions and type of the frame member variable are correct. The bounding box test verifies if the BoundingBox class can be constructed with either four integer arguments or two Point objects. It then tests that the member variables of the BoundingBox object are initialised correctly for both cases.
 
+## Additional Information 
 
-
-## GoogleTest
-
+For more information regarding the steps of creating our unit testing process, check out the <code>README.md</code> under our [unitTesting](https://github.com/patrickbrawley/gymBuddi/tree/main/unitTesting) directory. 
 
 
