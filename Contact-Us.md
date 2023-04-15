@@ -1,5 +1,5 @@
 <h2>Who are we?</h2>
-<p> GymBuddi is being developed by a team of MEng Electronic and Electrical Engineering students from the University of Glasgow, please feel free to get in contact with any of us if you have any questions. </p>
+<p> gymBuddi is being developed by a team of MEng Electronic and Electrical Engineering students from the University of Glasgow, please feel free to get in contact with any of us if you have any questions. </p>
 <h2>Emails</h2>
     <ul>
    <li> gymbuddi@gmail.com - Team Email </li>
