@@ -6,3 +6,14 @@
 <a href="https://twitter.com/GymBuddi_pi" target="blank"><img align="center" src=https://github.com/patrickbrawley/gymBuddi/blob/main/Images/twitter.png alt="twitter" height="150" width="100" /></a>·
 <a href="https://instagram.com/gymbuddipi/" target="blank"><img align="center" src=https://github.com/patrickbrawley/gymBuddi/blob/main/Images/instagram.png alt="instagram" height="150" width="100" /></a>
 </div>
+<br>
+As well as twitter and Instagram, the GymBuddi team have reached out to the coding community through chat forums and discussions. They have been approached in order to further promote and advertise our product to help it gain as much traction as possible. The chat forums reached out to were as follows. 
+<br>
+
+* The DEV Community 
+* YCombinator
+* Gitter chatrooms 
+* The Encode Community
+
+Engaging with those that operate primarily within the coding field was crucial for software development for a project of our scale. Time will tell whether or not our efforts have yielded any reward regardless, any attention towards the gymBuddi will be welcomed! 
+
