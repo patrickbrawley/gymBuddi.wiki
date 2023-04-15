@@ -25,7 +25,7 @@ make
 ## To Run type this command into your terminal.
 <code>./gymBuddi
 
-## Thats you ready to get your Gainz!!! Your screen should now look like this, hopefully with better looking people on the camera window!
+## You're now ready to get your Gainz!!! Your screen should now look like this, hopefully with better looking people on the camera window!
 
 <div align="center">
    <img src=https://github.com/patrickbrawley/gymBuddi/blob/main/Images/sexyboys.jpg alt="hardware" width="600" div align=center />
