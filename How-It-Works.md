@@ -34,7 +34,13 @@ Our intuitive and user-friendly Graphical User Interface (GUI) that was develope
 
 # Processing Pipeline 
 
-The primary focus in GymBuddi's software architecture design has been the development of an efficient video processing pipeline. The pipeline enables the detection and counting of exercise repetitions in real-time. The architecture consists of a series of interconnected components, or pipeline links, that process the video frames and extract relevant information about the exercises being performed.
+The primary focus in GymBuddi's software architecture design has been the development of an efficient video processing pipeline. The pipeline enables the detection and counting of exercise repetitions in real-time. The architecture consists of a series of interconnected components, or pipeline links, that process the video frames and extract relevant information about the exercises being performed. Once the user is in the correct positions a timer would start counting up.
+
+gymBuddi followed SOLID PRINCIPLES of software design to ensure maintainability, extensibility, and flexibility. The SOLID principles are a set of guidelines for writing maintainable and extensible software, with the ultimate goal of reducing the cost of development and maintenance over time. By the team adhering to these principles, the code was easier to understand, modify, and test, while reducing the risk of introducing bugs or unintended behaviour. In summary, following the SOLID principle improved the overall quality and longevity of the code.
+
+The gymBuddi software follows SOLID principles by utilising the Open/Closed principle through the use of an inheritance hierarchy to implement its pipeline elements. The base class SceneCallback defines a pure virtual function NextScene(), allowing for flexibility and extensibility by allowing inheriting classes to receive a Scene object via a callback. The PipelineLink class, derived from SceneCallback, adds the RegisterCallback() method to facilitate the transmission and reception of Scene objects for intermediate video processing stages, thus adhering to the Single Responsibility principle.
+
+Furthermore, by extending these interfaces to produce interchangeable pipeline elements that serve a common interface, the software demonstrates adherence to the Interface Segregation principle. The use of derived classes such as Camera, PreProcessor, LinkSplitter, and SchedulableLink also illustrates adherence to the Liskov Substitution principle, as they are substitutable for their base class PipelineLink. 
 
 The main components of the GymBuddi processing pipeline include:
 
