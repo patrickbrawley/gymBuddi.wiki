@@ -8,14 +8,14 @@ The gymBuddi team are still working on developing our video processing code howe
 
 **Qt** Is also required for our GUI. Please follow these simple steps to install Qt
 
-Install the QT5 and Qwt Development Packages type the following commands into your raspberry pi terminal.
+Install the QT5 and Qwt Development Packages type the following commands into your Raspberry Pi terminal.
 
 <code>apt-get install qtdeclarative5-dev-tools
 apt-get install libqwt-qt5-dev</code>
 
-Thats all the prerequisites required! Your now ready to build your Personal Workout Companion
+Thats all the prerequisites required! You're now ready to build your Personal Workout Companion!
 
-## To Build type these commands into your terminal.
+## To Build, type these commands into your terminal.
 
 <code> git clone https://github.com/patrickbrawley/gymBuddi.git
 cd /gymBuddi/code/GUI-3 
