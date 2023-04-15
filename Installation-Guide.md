@@ -1,6 +1,6 @@
 # HOW TO INSTALL OUR GUI
 
-The GymBuddi team are still working on developing our video processing code however we have released our GUI so feel free to take a look. Dont forget to follow us on social media to stay up to date on the projects progress!
+The gymBuddi team are still working on developing our video processing code however we have released our GUI so feel free to take a look. Don't forget to follow us on social media to stay up to date on the projects progress!
 
 ## Prerequisites
 
