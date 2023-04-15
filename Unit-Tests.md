@@ -19,7 +19,7 @@ Expectations, represented as "EXPECT_", are used when the condition is expected 
 
 ## Unit Testing Foundation
 
-In order for the unit tests to take fruition, a framework was required which can either be constructed or imported. For the gymBuddi's unit tests, the GoogleTest framework was selected for it's diverse testing library and it's ease of implementation. 
+In order for the unit tests to take fruition, a framework was required which can either be constructed or imported. For the gymBuddi's unit tests, the [GoogleTest](https://github.com/google/googletest/) framework was selected for it's diverse library and it's ease of implementation. 
 
 
 ## The GymBuddi's Unit Tests
