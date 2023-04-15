@@ -49,7 +49,7 @@ These unit tests were developed to assess the individual components of the class
 
 #### CNN Processor Unit Test
 
-The <code>cnnprocessor_test.cpp</code> test file assesses the CNNProcessor class by loading a sample image and creating a sample scene from the image. This validation case consists of three test cases where the first case, "ProcessScene", determines whether the CNNProcessor can process a scene and check that the result is a valid pose where it then checks that the processed scene result is greater than the UNKNOWN pose value and less than the NUM_POSES value. The second & third test case "MakeBlob" tests whether the CNNProcessor can make a blob from a scene and checks that the resulting blob has the correct dimensions. It then checks that the resulting blob's width and height dimensions are equal to the input dimensions specified in the cnnProcessor settings.
+The <code>cnnprocessor_test.cpp</code> test file assesses the <code>CNNProcessor</code> class by loading a sample image and creating a sample scene from the image. This validation case consists of three test cases where the first case, "ProcessScene", determines whether the <code>CNNProcessor</code> can process a scene and check that the result is a valid pose where it then checks that the processed scene result is greater than the UNKNOWN pose value and less than the NUM_POSES value. The second & third test case "MakeBlob" tests whether the <code>CNNProcessor</code> can make a blob from a scene and checks that the resulting blob has the correct dimensions. It then checks that the resulting blob's width and height dimensions are equal to the input dimensions specified in the <code>CNNProcessor</code> settings.
 
 
 #### Link Splitter Unit Test
