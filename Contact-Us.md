@@ -7,3 +7,14 @@
    <li> 2355831r@student.gla.ac.uk - Andrew Rollo </li>
     </ul>
     </br>
+
+
+<div align="left">
+   <h2>Social Media</h2>
+   <p>Or reach out on Social Media!</p>
+   <p align="center">
+<a href="https://twitter.com" target="blank"><img align="center" src=https://github.com/patrickbrawley/gymBuddi/blob/main/Images/twitter.png alt="twitter" height="150" width="100" /></a>·
+<a href="https://instagram.com/gymbuddipi/" target="blank"><img align="center" src=https://github.com/patrickbrawley/gymBuddi/blob/main/Images/instagram.png alt="instagram" height="150" width="100" /></a>·
+    </br>
+    </br>
+</div>
