@@ -1,4 +1,4 @@
-# Unit Testing Overview
+# Unit Testing Overview 🛠
 
 This overview expands on the concept of unit testing and how it was integrated within our development process. 
 
